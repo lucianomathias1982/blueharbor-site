@@ -10,6 +10,7 @@
 
   const APK_URL = 'https://github.com/lucianomathias1982/blueharbor-site/releases/latest/download/BlueHarbor-android.apk';
   const APP_URL = 'app/';
+  const TESTFLIGHT_URL = 'https://testflight.apple.com/join/PYSbY8pD';
   const SPOT = { lat: -23.7785, lng: -45.3615 }; // canal de São Sebastião, em frente à vila de Ilhabela
   const TZ = 'America/Sao_Paulo';
 
@@ -47,8 +48,8 @@
     setCta(primary, APK_URL, icon.download, 'Baixar para Android');
     setCta(secondary, APP_URL, icon.screen, 'Abrir no navegador');
   } else if (os === 'ios') {
-    setCta(primary, APP_URL, icon.screen, 'Abrir no iPhone');
-    setCta(secondary, '#baixar', icon.phone, 'Instalar no iPhone');
+    setCta(primary, TESTFLIGHT_URL, icon.download, 'Baixar no TestFlight');
+    setCta(secondary, APP_URL, icon.screen, 'Abrir no navegador');
   } else {
     setCta(primary, APP_URL, icon.screen, 'Abrir a plataforma');
     setCta(secondary, '#baixar', icon.phone, 'Baixar para o celular');
